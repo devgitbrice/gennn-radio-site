@@ -1,19 +1,19 @@
 # radio.gennn.live
 
-Page de présentation statique (HTML/CSS) de l'app iOS **Gennn Radio** — « L'actu IA en 1 minute ».
+Static landing page (HTML/CSS) for the **Gennn Radio** iOS app — "AI news in 1 minute". Live at https://radio.gennn.live.
 
-## Contenu
-- `index.html`, `style.css` : la page (aucune dépendance, aucun build).
-- `assets/` : icône et captures d'écran de l'app (redimensionnées).
-- Le badge « Télécharger dans l'App Store » est le badge officiel servi par Apple (toolbox.marketingtools.apple.com).
+## Contents
+- `index.html`, `style.css`: the page (no dependencies, no build step).
+- `assets/`: app icon and screenshots (resized).
+- The "Download on the App Store" badge is Apple's official badge, served by Apple (toolbox.marketingtools.apple.com).
 
-## À faire quand l'app est publiée
-Remplacer `idXXXXXXXXXX` dans `index.html` (2 liens) par l'identifiant App Store, et décommenter la balise `apple-itunes-app` dans le `<head>` (bannière Safari iOS).
+## When the app is live
+The App Store links already point to `https://apps.apple.com/app/id6842057633`. Uncomment the `apple-itunes-app` meta tag in `<head>` to enable the Safari smart banner on iOS.
 
-## Aperçu local
+## Local preview
 ```bash
 python3 -m http.server 8787
 ```
 
-## Déploiement
-Projet statique Vercel (aucun framework, répertoire racine), domaine `radio.gennn.live`.
+## Deployment
+Vercel project `gennn-radio-site` (no framework, repo root), connected to this repo: every push to `main` deploys to production. Domain `radio.gennn.live` (CNAME at Gandi).
